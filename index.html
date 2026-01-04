@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Toolizy - Advanced Typography & Motion Graphics Generator. Create stunning animated text with Arabic support, physics-based animations, and professional export options.">
+    <meta name="keywords"
+        content="typography, motion graphics, animated text, Arabic typography, kinetic type, text animation, SVG animation">
+    <meta name="author" content="Toolizy">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Toolizy - Typography & Motion Graphics Generator">
+    <meta property="og:description" content="Create stunning animated typography with advanced Arabic support">
+    <meta property="og:type" content="website">
+
+    <title>Toolizy - Typography & Motion Graphics Generator</title>
+
+    <!-- Google Fonts - Arabic & English -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <!-- Google AdSense Header -->
+    <div class="ad-container ad-header" id="ad-header">
+        <div class="ad-placeholder">Advertisement (728x90)</div>
+    </div>
+
+    <div class="app-container">
+        <!-- Sidebar Control Panel -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <span class="logo-icon">✨</span>
+                    <span class="logo-text">Toolizy</span>
+                </div>
+                <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle Sidebar">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 12h18M3 6h18M3 18h18" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Google AdSense Sidebar -->
+            <div class="ad-container ad-sidebar" id="ad-sidebar">
+                <div class="ad-placeholder">Ad (300x250)</div>
+            </div>
+
+            <!-- Text Input Section -->
+            <div class="control-section">
+                <h3 class="section-title">
+                    <span class="section-icon">📝</span>
+                    Text Input
+                </h3>
+                <div class="text-input-wrapper">
+                    <textarea id="textInput" class="text-input" placeholder="Type your text here... اكتب نصك هنا"
+                        rows="3">Toolizy</textarea>
+                    <div class="text-direction">
+                        <button class="direction-btn active" data-dir="auto" title="Auto Detect">Auto</button>
+                        <button class="direction-btn" data-dir="ltr" title="Left to Right">LTR</button>
+                        <button class="direction-btn" data-dir="rtl" title="Right to Left">RTL</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Animation Selection -->
+            <div class="control-section">
+                <h3 class="section-title">
+                    <span class="section-icon">🎬</span>
+                    Animation
+                </h3>
+                <div class="animation-grid" id="animationGrid">
+                    <button class="animation-card active" data-animation="wave">
+                        <span class="anim-icon">🌊</span>
+                        <span class="anim-name">Wave</span>
+                    </button>
+                    <button class="animation-card" data-animation="ribbon">
+                        <span class="anim-icon">🎀</span>
+                        <span class="anim-name">Ribbon</span>
+                    </button>
+                    <button class="animation-card" data-animation="magnetic">
+                        <span class="anim-icon">🧲</span>
+                        <span class="anim-name">Magnetic</span>
+                    </button>
+                    <button class="animation-card" data-animation="liquid">
+                        <span class="anim-icon">💧</span>
+                        <span class="anim-name">Liquid</span>
+                    </button>
+                    <button class="animation-card" data-animation="orbit">
+                        <span class="anim-icon">🪐</span>
+                        <span class="anim-name">Orbit</span>
+                    </button>
+                    <button class="animation-card" data-animation="pulse">
+                        <span class="anim-icon">💫</span>
+                        <span class="anim-name">Pulse</span>
+                    </button>
+                    <button class="animation-card" data-animation="typing">
+                        <span class="anim-icon">⌨️</span>
+                        <span class="anim-name">Typing</span>
+                    </button>
+                    <button class="animation-card" data-animation="gravity">
+                        <span class="anim-icon">🍎</span>
+                        <span class="anim-name">Gravity</span>
+                    </button>
+                    <button class="animation-card" data-animation="disintegrate">
+                        <span class="anim-icon">💨</span>
+                        <span class="anim-name">Dissolve</span>
+                    </button>
+                    <button class="animation-card" data-animation="calligraphy">
+                        <span class="anim-icon">🖋️</span>
+                        <span class="anim-name">Calligraphy</span>
+                    </button>
+
+                    <button class="animation-card" data-animation="bounce">
+                        <span class="anim-icon">⚡</span>
+                        <span class="anim-name">Bounce</span>
+                    </button>
+                    <button class="animation-card" data-animation="glitch">
+                        <span class="anim-icon">📺</span>
+                        <span class="anim-name">Glitch</span>
+                    </button>
+                    <button class="animation-card" data-animation="matrix">
+                        <span class="anim-icon">🔢</span>
+                        <span class="anim-name">Matrix</span>
+                    </button>
+                    <button class="animation-card" data-animation="neon">
+                        <span class="anim-icon">💡</span>
+                        <span class="anim-name">Neon</span>
+                    </button>
+                    <button class="animation-card" data-animation="ribbon-advanced">
+                        <span class="anim-icon">🎀</span>
+                        <span class="anim-name">Ribbon+</span>
+                    </button>
+                    <button class="animation-card" data-animation="stripes">
+                        <span class="anim-icon">🌈</span>
+                        <span class="anim-name">Stripes</span>
+                    </button>
+                    <button class="animation-card" data-animation="elastic-band">
+                        <span class="anim-icon">🔗</span>
+                        <span class="anim-name">Elastic</span>
+                    </button>
+                    <button class="animation-card" data-animation="rainbow-wave">
+                        <span class="anim-icon">🦄</span>
+                        <span class="anim-name">Rainbow</span>
+                    </button>
+                    <button class="animation-card" data-animation="snake">
+                        <span class="anim-icon">🐍</span>
+                        <span class="anim-name">Snake</span>
+                    </button>
+                    <button class="animation-card" data-animation="flag">
+                        <span class="anim-icon">🚩</span>
+                        <span class="anim-name">Flag</span>
+                    </button>
+                    <button class="animation-card" data-animation="dna">
+                        <span class="anim-icon">🧬</span>
+                        <span class="anim-name">DNA</span>
+                    </button>
+                    <button class="animation-card" data-animation="double-helix">
+                        <span class="anim-icon">🧬</span>
+                        <span class="anim-name">Helix x2</span>
+                    </button>
+                    <button class="animation-card" data-animation="ladder">
+                        <span class="anim-icon">🪜</span>
+                        <span class="anim-name">Ladder</span>
+                    </button>
+                    <button class="animation-card" data-animation="chain">
+                        <span class="anim-icon">🔗</span>
+                        <span class="anim-name">Chain</span>
+                    </button>
+                    <button class="animation-card" data-animation="twist-ring">
+                        <span class="anim-icon">💍</span>
+                        <span class="anim-name">Twist</span>
+                    </button>
+                    <!-- New Shapes -->
+                    <button class="animation-card" data-animation="circle">
+                        <span class="anim-icon">⭕</span>
+                        <span class="anim-name">Ring</span>
+                    </button>
+                    <button class="animation-card" data-animation="cylinder">
+                        <span class="anim-icon">🎯</span>
+                        <span class="anim-name">Cylinder</span>
+                    </button>
+                    <button class="animation-card" data-animation="cone">
+                        <span class="anim-icon">🌪️</span>
+                        <span class="anim-name">Cone</span>
+                    </button>
+                    <button class="animation-card" data-animation="spiral">
+                        <span class="anim-icon">🌀</span>
+                        <span class="anim-name">Spiral</span>
+                    </button>
+                    <button class="animation-card" data-animation="torus">
+                        <span class="anim-icon">🍩</span>
+                        <span class="anim-name">Torus</span>
+                    </button>
+                    <button class="animation-card" data-animation="sphere">
+                        <span class="anim-icon">🌐</span>
+                        <span class="anim-name">Sphere</span>
+                    </button>
+                    <button class="animation-card" data-animation="pyramid">
+                        <span class="anim-icon">🔺</span>
+                        <span class="anim-name">Pyramid</span>
+                    </button>
+                </div>
+            </div>
+            <!-- Visual Effects -->
+            <div class="control-section">
+                <h3 class="section-title">
+                    <span class="section-icon">✨</span>
+                    Visual Style
+                </h3>
+                <div class="style-grid">
+                    <button class="style-card active" data-style="default">Normal</button>
+                    <button class="style-card" data-style="neon">Neon</button>
+                    <button class="style-card" data-style="retro">Retro</button>
+                    <button class="style-card" data-style="outline">Outline</button>
+                    <button class="style-card" data-style="glitch">Glitch</button>
+                    <button class="style-card" data-style="3d">3D</button>
+                </div>
+
+                <div class="control-group" style="margin-top: 15px;">
+                    <label class="control-label">Background</label>
+                    <select id="bgSelect" class="font-select">
+                        <option value="grid">Grid (Cyber)</option>
+                        <option value="particles">Particles</option>
+                        <option value="flow">Flow Mesh</option>
+                        <option value="aurora">Aurora</option>
+                        <option value="stars">Starfield</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <div class="control-section">
+                <h3 class="section-title">
+                    <span class="section-icon">⚙️</span>
+                    Controls
+                </h3>
+
+                <div class="control-group">
+                    <label class="control-label">
+                        <span>Speed</span>
+                        <span class="control-value" id="speedValue">1.0x</span>
+                    </label>
+                    <input type="range" class="slider" id="speedSlider" min="0.1" max="3" step="0.1" value="1">
+                </div>
+
+                <div class="control-group">
+                    <label class="control-label">
+                        <span>Amplitude</span>
+                        <span class="control-value" id="amplitudeValue">50</span>
+                    </label>
+                    <input type="range" class="slider" id="amplitudeSlider" min="10" max="200" step="5" value="50">
+                </div>
+
+                <div class="control-group">
+                    <label class="control-label">
+                        <span>Frequency</span>
+                        <span class="control-value" id="frequencyValue">2</span>
+                    </label>
+                    <input type="range" class="slider" id="frequencySlider" min="0.5" max="10" step="0.5" value="2">
+                </div>
+
+                <div class="control-group">
+                    <label class="control-label">
+                        <span>Font Size</span>
+                        <span class="control-value" id="fontSizeValue">72px</span>
+                    </label>
+                    <input type="range" class="slider" id="fontSizeSlider" min="24" max="200" step="4" value="72">
+                </div>
+
+                <div class="control-group">
+                    <label class="control-label">
+                        <span>Letter Spacing</span>
+                        <span class="control-value" id="spacingValue">0</span>
+                    </label>
+                    <input type="range" class="slider" id="spacingSlider" min="-20" max="50" step="1" value="0">
+                </div>
+
+                <div class="control-group">
+                    <label class="control-label">
+                        <span>Glow Intensity</span>
+                        <span class="control-value" id="glowValue">0</span>
+                    </label>
+                    <input type="range" class="slider" id="glowSlider" min="0" max="50" step="1" value="0">
+                </div>
+            </div>
+
+            <!-- Colors -->
+            <div class="control-section">
+                <h3 class="section-title">
+                    <span class="section-icon">🎨</span>
+                    Colors
+                </h3>
+
+                <div class="color-controls">
+                    <div class="color-group">
+                        <label>Text Color</label>
+                        <div class="color-picker-wrapper">
+                            <input type="color" id="textColor" value="#ffffff" class="color-picker">
+                            <span class="color-hex">#ffffff</span>
+                        </div>
+                    </div>
+                    <div class="color-group">
+                        <label>Background</label>
+                        <div class="color-picker-wrapper">
+                            <input type="color" id="bgColor" value="#0a0a0f" class="color-picker">
+                            <span class="color-hex">#0a0a0f</span>
+                        </div>
+                    </div>
+                    <div class="color-group">
+                        <label>Accent</label>
+                        <div class="color-picker-wrapper">
+                            <input type="color" id="accentColor" value="#6366f1" class="color-picker">
+                            <span class="color-hex">#6366f1</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="color-presets">
+                    <button class="color-preset" data-colors='{"text":"#ffffff","bg":"#0a0a0f","accent":"#6366f1"}'
+                        style="background: linear-gradient(135deg, #6366f1, #0a0a0f)"></button>
+                    <button class="color-preset" data-colors='{"text":"#00ff88","bg":"#0d1117","accent":"#00ff88"}'
+                        style="background: linear-gradient(135deg, #00ff88, #0d1117)"></button>
+                    <button class="color-preset" data-colors='{"text":"#ff6b6b","bg":"#1a1a2e","accent":"#ff6b6b"}'
+                        style="background: linear-gradient(135deg, #ff6b6b, #1a1a2e)"></button>
+                    <button class="color-preset" data-colors='{"text":"#ffd93d","bg":"#1e1e1e","accent":"#ffd93d"}'
+                        style="background: linear-gradient(135deg, #ffd93d, #1e1e1e)"></button>
+                    <button class="color-preset" data-colors='{"text":"#a855f7","bg":"#0f0f23","accent":"#ec4899"}'
+                        style="background: linear-gradient(135deg, #a855f7, #ec4899)"></button>
+                    <button class="color-preset" data-colors='{"text":"#22d3ee","bg":"#0c1222","accent":"#3b82f6"}'
+                        style="background: linear-gradient(135deg, #22d3ee, #3b82f6)"></button>
+                    <button class="color-preset" data-colors='{"text":"#f472b6","bg":"#18181b","accent":"#f472b6"}'
+                        style="background: linear-gradient(135deg, #f472b6, #18181b)"></button>
+                    <button class="color-preset" data-colors='{"text":"#4ade80","bg":"#052e16","accent":"#22c55e"}'
+                        style="background: linear-gradient(135deg, #4ade80, #052e16)"></button>
+                </div>
+            </div>
+
+            <!-- Font Selection -->
+            <div class="control-section">
+                <h3 class="section-title">
+                    <span class="section-icon">🔤</span>
+                    Font
+                </h3>
+                <select id="fontSelect" class="font-select">
+                    <optgroup label="Arabic Fonts">
+                        <option value="Cairo" selected>Cairo</option>
+                        <option value="Tajawal">Tajawal</option>
+                        <option value="Amiri">Amiri</option>
+                        <option value="Noto Kufi Arabic">Noto Kufi Arabic</option>
+                    </optgroup>
+                    <optgroup label="English Fonts">
+                        <option value="Inter">Inter</option>
+                        <option value="Space Grotesk">Space Grotesk</option>
+                        <option value="Poppins">Poppins</option>
+                        <option value="Montserrat">Montserrat</option>
+                    </optgroup>
+                    <optgroup label="Display Fonts">
+                        <option value="Playfair Display">Playfair Display</option>
+                        <option value="Bebas Neue">Bebas Neue</option>
+                        <option value="Anton">Anton</option>
+                    </optgroup>
+                </select>
+
+                <div class="font-weight-control">
+                    <label class="control-label">
+                        <span>Font Weight</span>
+                        <span class="control-value" id="weightValue">700</span>
+                    </label>
+                    <input type="range" class="slider" id="weightSlider" min="300" max="900" step="100" value="700">
+                </div>
+            </div>
+
+            <!-- Special Modes -->
+            <div class="control-section">
+                <h3 class="section-title">
+                    <span class="section-icon">✨</span>
+                    Special Modes
+                </h3>
+                <div class="special-modes">
+                    <button class="special-mode-btn" id="inspireBtn">
+                        <span class="mode-icon">🎲</span>
+                        <span class="mode-text">Inspire Me</span>
+                    </button>
+                    <button class="special-mode-btn" id="poetryBtn">
+                        <span class="mode-icon">📜</span>
+                        <span class="mode-text">Arabic Poetry</span>
+                    </button>
+                    <button class="special-mode-btn" id="logoBtn">
+                        <span class="mode-icon">🏷️</span>
+                        <span class="mode-text">Logo Animator</span>
+                    </button>
+                    <button class="special-mode-btn" id="kidsBtn">
+                        <span class="mode-icon">🎈</span>
+                        <span class="mode-text">Kids Fun Mode</span>
+                    </button>
+                    <button class="special-mode-btn" id="audioBtn">
+                        <span class="mode-icon">🎵</span>
+                        <span class="mode-text">Audio Reactive</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Actions -->
+            <div class="control-section actions-section">
+                <div class="action-buttons">
+                    <button class="action-btn primary" id="playPauseBtn">
+                        <svg class="play-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M8 5v14l11-7z" />
+                        </svg>
+                        <svg class="pause-icon hidden" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M6 4h4v16H6V4zm8 0h4v16h-4V4z" />
+                        </svg>
+                        <span>Play</span>
+                    </button>
+                    <button class="action-btn" id="resetBtn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                            <path d="M3 3v5h5" />
+                        </svg>
+                        <span>Reset</span>
+                    </button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Stage -->
+        <main class="main-stage">
+            <!-- Top Toolbar -->
+            <div class="toolbar">
+                <div class="toolbar-left">
+                    <button class="toolbar-btn" id="fullscreenBtn" title="Fullscreen">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3" />
+                        </svg>
+                    </button>
+                    <button class="toolbar-btn" id="gridBtn" title="Toggle Grid">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z" />
+                        </svg>
+                    </button>
+                    <div class="toolbar-divider"></div>
+                    <span class="toolbar-info" id="fpsCounter">60 FPS</span>
+                </div>
+
+                <div class="toolbar-center">
+                    <div class="zoom-controls">
+                        <button class="zoom-btn" id="zoomOut">−</button>
+                        <span class="zoom-value" id="zoomValue">100%</span>
+                        <button class="zoom-btn" id="zoomIn">+</button>
+                    </div>
+                </div>
+
+                <div class="toolbar-right">
+                    <button class="toolbar-btn" id="themeToggle" title="Toggle Theme">
+                        <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5" />
+                            <path
+                                d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+                        </svg>
+                        <svg class="moon-icon hidden" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                        </svg>
+                    </button>
+                    <div class="toolbar-divider"></div>
+                    <button class="toolbar-btn export-btn" id="exportBtn" title="Export">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                            <polyline points="7 10 12 15 17 10" />
+                            <line x1="12" y1="15" x2="12" y2="3" />
+                        </svg>
+                        <span>Export</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Canvas Container -->
+            <div class="canvas-container" id="canvasContainer">
+                <canvas id="mainCanvas"></canvas>
+                <div class="canvas-overlay" id="canvasOverlay"></div>
+            </div>
+
+            <!-- Timeline (for advanced mode) -->
+            <div class="timeline" id="timeline">
+                <div class="timeline-header">
+                    <span class="timeline-time" id="currentTime">0:00</span>
+                    <div class="timeline-controls">
+                        <button class="timeline-btn" id="timelinePlay">▶</button>
+                        <button class="timeline-btn" id="timelineStop">⬛</button>
+                    </div>
+                    <span class="timeline-duration" id="duration">/ 5:00</span>
+                </div>
+                <div class="timeline-track">
+                    <div class="timeline-progress" id="timelineProgress"></div>
+                    <div class="timeline-scrubber" id="scrubber"></div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Export Modal -->
+        <div class="modal" id="exportModal">
+            <div class="modal-backdrop"></div>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Export Animation</h2>
+                    <button class="modal-close" id="closeExportModal">×</button>
+                </div>
+                <div class="modal-body">
+                    <div class="export-options">
+                        <button class="export-option" data-format="gif">
+                            <span class="export-icon">🖼️</span>
+                            <span class="export-name">GIF</span>
+                            <span class="export-desc">Animated image</span>
+                        </button>
+                        <button class="export-option" data-format="mp4">
+                            <span class="export-icon">🎬</span>
+                            <span class="export-name">MP4</span>
+                            <span class="export-desc">Video file</span>
+                        </button>
+                        <button class="export-option" data-format="webm">
+                            <span class="export-icon">📹</span>
+                            <span class="export-name">WebM</span>
+                            <span class="export-desc">Web video</span>
+                        </button>
+                        <button class="export-option" data-format="svg">
+                            <span class="export-icon">📐</span>
+                            <span class="export-name">SVG</span>
+                            <span class="export-desc">Vector animation</span>
+                        </button>
+                        <button class="export-option" data-format="png">
+                            <span class="export-icon">📷</span>
+                            <span class="export-name">PNG</span>
+                            <span class="export-desc">Static frame</span>
+                        </button>
+                        <button class="export-option" data-format="code">
+                            <span class="export-icon">💻</span>
+                            <span class="export-name">Code</span>
+                            <span class="export-desc">CSS/JS</span>
+                        </button>
+                    </div>
+
+                    <div class="export-settings">
+                        <h3>Settings</h3>
+                        <div class="export-setting">
+                            <label>Duration (seconds)</label>
+                            <input type="number" id="exportDuration" value="5" min="1" max="30">
+                        </div>
+                        <div class="export-setting">
+                            <label>Quality</label>
+                            <select id="exportQuality">
+                                <option value="high">High (1080p)</option>
+                                <option value="medium" selected>Medium (720p)</option>
+                                <option value="low">Low (480p)</option>
+                            </select>
+                        </div>
+                        <div class="export-setting" id="codeFormatSetting" style="display: none;">
+                            <label>Code Format</label>
+                            <select id="exportCodeFormat">
+                                <option value="html" selected>WordPress Embed (HTML)</option>
+                                <option value="css">CSS Only</option>
+                                <option value="js">JavaScript</option>
+                                <option value="json">JSON</option>
+                            </select>
+                        </div>
+                        <div class="export-setting" id="fpsSetting">
+                            <label>Frame Rate</label>
+                            <select id="exportFps">
+                                <option value="60">60 FPS</option>
+                                <option value="30" selected>30 FPS</option>
+                                <option value="24">24 FPS</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="export-progress hidden" id="exportProgress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <span class="progress-text" id="progressText">Preparing...</span>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" id="cancelExport">Cancel</button>
+                    <button class="btn btn-primary" id="startExport">Export</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Poetry Mode Modal -->
+        <div class="modal" id="poetryModal">
+            <div class="modal-backdrop"></div>
+            <div class="modal-content modal-lg">
+                <div class="modal-header">
+                    <h2>📜 Arabic Poetry Mode</h2>
+                    <button class="modal-close" id="closePoetryModal">×</button>
+                </div>
+                <div class="modal-body">
+                    <div class="poetry-input">
+                        <textarea id="poetryText" class="poetry-textarea" dir="rtl" placeholder="أدخل الأبيات الشعرية هنا...
+مثال:
+ألا ليت شعري هل أبيتن ليلة
+بوادٍ وحولي إذخرٌ وجليلُ"></textarea>
+                    </div>
+                    <div class="poetry-styles">
+                        <h4>Animation Style</h4>
+                        <div class="style-options">
+                            <button class="style-btn active" data-style="verse">Verse by Verse</button>
+                            <button class="style-btn" data-style="word">Word by Word</button>
+                            <button class="style-btn" data-style="letter">Letter by Letter</button>
+                            <button class="style-btn" data-style="fade">Cinematic Fade</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" id="cancelPoetry">Cancel</button>
+                    <button class="btn btn-primary" id="applyPoetry">Apply</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Toast Notifications -->
+        <div class="toast-container" id="toastContainer"></div>
+    </div>
+
+    <!-- Google AdSense Footer -->
+    <div class="ad-container ad-footer" id="ad-footer">
+        <div class="ad-placeholder">Advertisement (Responsive)</div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/utils/math.js"></script>
+    <script src="js/utils/colors.js"></script>
+    <script src="js/engine/renderer.js"></script>
+    <script src="js/engine/physics.js"></script>
+    <script src="js/arabic/rtl.js"></script>
+    <script src="js/arabic/tashkeel.js"></script>
+    <script src="js/engine/backgrounds.js"></script>
+    <script src="js/engine/renderer.js"></script>
+    <script src="js/animations/base.js"></script>
+    <script src="js/animations/wave.js"></script>
+    <script src="js/animations/ribbon.js"></script>
+    <script src="js/animations/magnetic.js"></script>
+    <script src="js/animations/liquid.js"></script>
+    <script src="js/animations/orbit.js"></script>
+    <script src="js/animations/pulse.js"></script>
+    <script src="js/animations/typing.js"></script>
+    <script src="js/animations/gravity.js"></script>
+    <script src="js/animations/disintegrate.js"></script>
+    <script src="js/animations/calligraphy.js"></script>
+    <script src="js/animations/cylinder.js"></script>
+    <script src="js/animations/spiral.js"></script>
+    <script src="js/animations/bounce.js"></script>
+    <script src="js/animations/glitch.js"></script>
+    <script src="js/animations/matrix.js"></script>
+    <script src="js/animations/neon.js"></script>
+    <script src="js/animations/ribbon-advanced.js"></script>
+    <script src="js/animations/stripes.js"></script>
+    <script src="js/animations/elastic-band.js"></script>
+    <script src="js/animations/rainbow-wave.js"></script>
+    <script src="js/animations/snake.js"></script>
+    <script src="js/animations/flag.js"></script>
+    <script src="js/animations/dna.js"></script>
+    <script src="js/animations/double-helix.js"></script>
+    <script src="js/animations/ladder.js"></script>
+    <script src="js/animations/chain.js"></script>
+    <script src="js/animations/twist-ring.js"></script>
+    <script src="js/animations/circle.js"></script>
+    <script src="js/animations/cone.js"></script>
+    <script src="js/animations/torus.js"></script>
+    <script src="js/animations/sphere.js"></script>
+    <script src="js/animations/pyramid.js"></script>
+    <script src="js/lib/gif.js"></script>
+    <script src="js/export/recorder.js"></script>
+    <script src="js/ui/controls.js"></script>
+    <script src="js/ui/presets.js"></script>
+    <script src="js/ui/storage.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
